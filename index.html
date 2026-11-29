@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kypros — Diorama Boxes &amp; Perfumery</title>
+  <meta name="description" content="Kypros is an artist in Cyprus making one-of-a-kind diorama boxes and composing classic, natural-led perfume under the name DUAM.">
+  <meta property="og:title" content="Kypros — Diorama Boxes & Perfumery">
+  <meta property="og:description" content="One-of-a-kind diorama boxes and classic perfumery (DUAM), made by hand in Cyprus.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='6' fill='%23c9a25e'/%3E%3Crect x='14' y='14' width='36' height='36' fill='%2315110d'/%3E%3Cpath d='M14 42 Q26 30 36 38 T50 34 V50 H14Z' fill='%236f7a4a'/%3E%3Ccircle cx='40' cy='24' r='5' fill='%23f1d9a6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    /* Apply a saved light/dark choice before the page paints (avoids a flash). */
+    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">Kypros</a>
+      <nav class="nav" aria-label="Main">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <ul id="nav-links" class="nav-links">
+          <li><a href="#dioramas">Dioramas</a></li>
+          <li><a href="#perfumery">Perfumery</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch light or dark theme" title="Light / dark">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-text reveal">
+          <p class="eyebrow">Artist · Cyprus</p>
+          <h1>Small worlds,<br><em>made by hand.</em></h1>
+          <p class="lead">
+            I'm Kypros. I build one-of-a-kind diorama boxes, each a whole scene held inside a frame,
+            and I compose perfume under the name <strong>DUAM</strong>.
+            You look into one and breathe in the other.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-solid" href="#dioramas">See the dioramas</a>
+            <a class="btn btn-line" href="#perfumery">Discover DUAM</a>
+          </div>
+        </div>
+
+        <!-- Illustrated diorama box. The layers move slightly with the pointer to show depth. -->
+        <figure class="hero-art reveal" aria-label="Illustration of a diorama box: a dusk landscape with cypress trees and a lit house, seen through a wooden frame">
+          <svg class="diorama" viewBox="0 0 400 480" role="img" aria-hidden="true">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#25304a"/>
+                <stop offset=".55" stop-color="#7d5a5a"/>
+                <stop offset="1" stop-color="#d79b5f"/>
+              </linearGradient>
+              <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#6b4a2e"/>
+                <stop offset=".5" stop-color="#4a3220"/>
+                <stop offset="1" stop-color="#2e1f14"/>
+              </linearGradient>
+              <radialGradient id="vignette" cx=".5" cy=".5" r=".75">
+                <stop offset=".55" stop-color="#000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000" stop-opacity=".6"/>
+              </radialGradient>
+              <clipPath id="opening"><rect x="30" y="30" width="340" height="420"/></clipPath>
+            </defs>
+
+            <rect width="400" height="480" rx="6" fill="url(#wood)"/>
+            <rect x="12" y="12" width="376" height="456" rx="3" fill="none" stroke="#000" stroke-opacity=".35" stroke-width="2"/>
+
+            <g clip-path="url(#opening)">
+              <rect x="0" y="0" width="400" height="480" fill="url(#sky)"/>
+              <g class="layer" data-depth="4">
+                <circle cx="268" cy="150" r="34" fill="#f3dcaa" opacity=".92"/>
+                <circle cx="268" cy="150" r="58" fill="#f3dcaa" opacity=".12"/>
+              </g>
+              <g class="layer" data-depth="8">
+                <path d="M-20 300 Q90 236 190 284 T420 262 V480 H-20Z" fill="#4b4a5f"/>
+              </g>
+              <g class="layer" data-depth="14">
+                <path d="M-20 342 Q110 298 214 336 T420 318 V480 H-20Z" fill="#3a3f33"/>
+                <ellipse cx="86" cy="304" rx="9" ry="44" fill="#1f2a1e"/>
+                <ellipse cx="106" cy="312" rx="7" ry="34" fill="#1f2a1e"/>
+                <ellipse cx="318" cy="300" rx="10" ry="48" fill="#1f2a1e"/>
+                <rect x="222" y="318" width="38" height="26" fill="#d9c7a3"/>
+                <polygon points="217,319 241,301 265,319" fill="#7a2e2a"/>
+                <rect x="232" y="326" width="8" height="8" fill="#f4c56d"/>
+                <rect x="246" y="330" width="8" height="14" fill="#5a4630"/>
+              </g>
+              <g class="layer" data-depth="22">
+                <path d="M-20 404 Q140 368 262 396 T420 384 V480 H-20Z" fill="#2a2419"/>
+                <rect x="150" y="380" width="4" height="15" rx="1" fill="#120e0a"/>
+                <circle cx="152" cy="376" r="3.4" fill="#120e0a"/>
+                <path d="M40 410 l4 -14 l3 14 M58 406 l3 -10 l3 10 M330 398 l4 -16 l3 16 M346 402 l3 -11 l3 11" stroke="#4e5a35" stroke-width="2" fill="none"/>
+              </g>
+              <rect x="30" y="30" width="340" height="420" fill="url(#vignette)"/>
+              <polygon points="30,30 150,30 30,190" fill="#fff" opacity=".05"/>
+            </g>
+            <rect x="30" y="30" width="340" height="420" fill="none" stroke="#120c07" stroke-width="5"/>
+          </svg>
+          <figcaption>Illustration. Photographs of the real boxes go in the gallery below.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== DIORAMAS ===================== -->
+    <section class="section" id="dioramas">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">01 · Diorama boxes</p>
+          <h2>Scenes you step into with your eyes.</h2>
+          <p class="section-intro">
+            Every box is built in layers (back wall, horizon, middle ground, foreground), so the scene
+            opens up the closer you lean in. Each one is made once. There are no series and no copies:
+            when a box is finished, that world exists in exactly one place.
+          </p>
+        </header>
+
+        <!--
+          GALLERY — EDIT ME
+          To use a real photo, put it in images/dioramas/ and replace the line
+              <div class="ph v1" role="img" aria-label="..."></div>
+          with
+              <img src="images/dioramas/box-01.jpg" alt="Short description of the scene" loading="lazy">
+          To add a box, copy one whole <article class="card"> … </article> block.
+        -->
+        <div class="gallery">
+          <article class="card reveal">
+            <div class="card-media"><div class="ph v1" role="img" aria-label="Placeholder for diorama box photo"></div></div>
+            <div class="card-body">
+              <h3>Box No. 01</h3>
+              <p class="meta">Title, materials and size to come</p>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card-media"><div class="ph v2" role="img" aria-label="Placeholder for diorama box photo"></div></div>
+            <div class="card-body">
+              <h3>Box No. 02</h3>
+              <p class="meta">Title, materials and size to come</p>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card-media"><div class="ph v3" role="img" aria-label="Placeholder for diorama box photo"></div></div>
+            <div class="card-body">
+              <h3>Box No. 03</h3>
+              <p class="meta">Title, materials and size to come</p>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card-media"><div class="ph v4" role="img" aria-label="Placeholder for diorama box photo"></div></div>
+            <div class="card-body">
+              <h3>Box No. 04</h3>
+              <p class="meta">Title, materials and size to come</p>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card-media"><div class="ph v5" role="img" aria-label="Placeholder for diorama box photo"></div></div>
+            <div class="card-body">
+              <h3>Box No. 05</h3>
+              <p class="meta">Title, materials and size to come</p>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card-media"><div class="ph v6" role="img" aria-label="Placeholder for diorama box photo"></div></div>
+            <div class="card-body">
+              <h3>Box No. 06</h3>
+              <p class="meta">Title, materials and size to come</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- EDIT ME: delete this block if you don't take commissions. -->
+        <aside class="note reveal">
+          <p><strong>Commissions.</strong> Have a place or a memory you'd like kept in a box?
+          I take on a small number of commissions each year.</p>
+          <a class="btn btn-line" href="#contact">Ask about a box</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== BRIDGE ===================== -->
+    <section class="bridge">
+      <div class="wrap narrow reveal">
+        <p class="bridge-quote">
+          A diorama holds a world you can look into. A perfume holds one you can breathe.
+          For me they come from the same instinct: making something small that feels
+          much bigger once you step inside.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== PERFUMERY ===================== -->
+    <section class="section" id="perfumery">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">02 · Perfumery</p>
+          <h2><span class="duam">DUAM</span> <span class="h2-sub">Classic perfumery, made slowly.</span></h2>
+          <p class="section-intro">
+            DUAM is my perfume house in the making. I'm drawn to the old school: oakmoss chypres,
+            leathers, and florals with a warm, animalic undertow. My references are the tradition of Mitsouko,
+            Bandit and Tabu, not today's clean, sweet crowd-pleasers.
+          </p>
+        </header>
+
+        <div class="pillars">
+          <article class="pillar reveal">
+            <span class="pillar-mark mark-moss" aria-hidden="true"></span>
+            <h3>Chypre</h3>
+            <p>Bright citrus over a deep base of oakmoss, labdanum and patchouli. Light on top, dark and mossy underneath.</p>
+          </article>
+          <article class="pillar reveal">
+            <span class="pillar-mark mark-leather" aria-hidden="true"></span>
+            <h3>Leather</h3>
+            <p>Dry, smoky and supple: resins and woods built to feel worn-in rather than new.</p>
+          </article>
+          <article class="pillar reveal">
+            <span class="pillar-mark mark-rose" aria-hidden="true"></span>
+            <h3>Animalic floral</h3>
+            <p>Rose and jasmine with skin underneath. Warm and a little dirty, never polite.</p>
+          </article>
+        </div>
+
+        <div class="approach">
+          <div class="approach-text reveal">
+            <h3>How I work</h3>
+            <p>
+              Real naturals are the backbone: oakmoss, labdanum, patchouli, vetiver, rose, jasmine,
+              and tinctures I prepare myself at the bench. Modern materials are there to lift, support
+              and fix, never to replace.
+            </p>
+            <p>
+              I learn by doing. Every idea starts as a small trial of a few grams, gets smelled over
+              days and weeks, and is rebuilt until it holds together.
+            </p>
+            <ul class="chips" aria-label="Materials at the heart of DUAM">
+              <li>Oakmoss</li><li>Labdanum</li><li>Patchouli</li><li>Vetiver</li>
+              <li>Rose</li><li>Jasmine</li><li>Bergamot</li><li>Costus root</li>
+            </ul>
+          </div>
+
+          <figure class="bottle reveal" aria-hidden="true">
+            <svg viewBox="0 0 200 260">
+              <defs>
+                <linearGradient id="juice" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#d7a85a"/>
+                  <stop offset="1" stop-color="#7a4a1e"/>
+                </linearGradient>
+              </defs>
+              <rect x="78" y="14" width="44" height="34" rx="4" class="cap"/>
+              <rect x="88" y="48" width="24" height="18" class="neck"/>
+              <path d="M40 78 Q40 66 52 66 H148 Q160 66 160 78 V228 Q160 244 144 244 H56 Q40 244 40 228Z" class="glass"/>
+              <path d="M48 120 H152 V226 Q152 236 142 236 H58 Q48 236 48 226Z" fill="url(#juice)" opacity=".9"/>
+              <rect x="66" y="150" width="68" height="40" rx="2" class="label"/>
+              <text x="100" y="176" text-anchor="middle" class="label-text">DUAM</text>
+              <path d="M54 84 V214" stroke="#fff" stroke-opacity=".25" stroke-width="5" stroke-linecap="round"/>
+            </svg>
+          </figure>
+        </div>
+
+        <aside class="note reveal">
+          <p><strong>In development.</strong> The first DUAM compositions are being worked out at the bench now.
+          Releases will be announced here first.</p>
+          <a class="btn btn-line" href="#contact">Get in touch</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <!-- EDIT ME: make this your own: how you started, what inspires you, where you work. -->
+    <section class="section about" id="about">
+      <div class="wrap narrow reveal">
+        <p class="eyebrow">03 · About</p>
+        <h2>Hands and nose.</h2>
+        <p>
+          I'm Kypros, an artist based in Cyprus. I work with my hands and my nose: building diorama
+          boxes in the studio and composing perfume at the bench. Both are slow crafts. They reward
+          patience, layering and a lot of looking (or smelling) before anything is called finished.
+        </p>
+        <p>
+          What ties my work together is a love of things made the old way: real materials, careful
+          construction, and pieces that are meant to be lived with for a long time.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <!--
+      EDIT ME: put your real details in the two links below:
+        mailto:you@example.com           → your email address
+        https://www.instagram.com/yourhandle/ → your Instagram
+      Delete a link you don't want shown.
+    -->
+    <section class="section contact" id="contact">
+      <div class="wrap narrow reveal">
+        <p class="eyebrow">04 · Contact</p>
+        <h2>Say hello.</h2>
+        <p>For commissions, collaborations, or a conversation about small worlds and old perfumes.</p>
+        <div class="cta-row">
+          <a class="btn btn-solid" href="mailto:you@example.com">Email me</a>
+          <a class="btn btn-line" href="https://www.instagram.com/yourhandle/" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> Kypros · DUAM</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
